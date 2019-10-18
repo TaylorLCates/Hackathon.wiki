@@ -1,0 +1,1 @@
+This is the most amazing customer footer you have ever seen in your entire life.  You can't stop looking at it, it's so awesome.  Don't deny it's amazing.
