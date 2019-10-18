@@ -17,15 +17,3 @@ The following table outlines the high level game constructs for the game.
 | 4     | To Scale Millenium Falcon Replica | Han Incredibly Solo      | Hokey Religion           | Mad Lib starwars quotes                                                           | Regular mad libs - you fill it out, you win                                                                                                                                                                  |
 | 5     | Generic City Park                 | LARPer                   | Authentic Replica Armour | Attack until the LARPer yeilds                                                    | Regular attack/swing mechanics. Include fun Monty Python quotes: none shall pass                                                                                                                             |
 | 6     | Final Destination                 | The Master Hand          | Thumbs Up                | Use all the things we have collected to defeat him (figure out the correct order) | Random permutations of the 5 previous items.  You have to hand them to master hand in the correct order, one at a time.  If it isn't the correct one, it will throw all the items handed so far back at you. |
-
-## # Shuffle Collection:
-        if (1==1){
-            ArrayList<String> nfcEast = new ArrayList<String>();
-            nfcEast.add("cowboys");
-            nfcEast.add("redskins");
-            nfcEast.add("giants");
-            nfcEast.add("eagles");
-            Collections.shuffle(nfcEast);
-            System.out.print(nfcEast.get(0));
-            return;
-        }
